@@ -1,0 +1,162 @@
+.form-group {
+    position: relative;
+    margin-bottom: 20px;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 12px;
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.ggg {
+    margin-top: 5px;
+    font-size: 14px;
+    color: #555;
+}
+
+body input {
+    border: 1px solid #959191;
+
+    padding: 12px;
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    margin: 10px;
+
+
+}
+
+body {
+    background-color: rgb(234, 233, 255);
+    margin: 0%;
+    padding: 0%;
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.qogoz {
+    max-width: 65%;
+    background-color: #ffffff;
+    margin: 50px auto;
+    padding: 30px;
+    border-radius: 8px;
+
+
+}
+
+div {
+    padding: 20px;
+}
+
+input {
+    justify-content: space-between;
+}
+
+.group input {
+    width: 40%;
+}
+.group{
+    display: flex;
+    justify-content: space-around;
+}
+
+.hi input {
+    width: 100%;
+
+}
+
+.pol input {
+    width: 40%;
+}
+.pol{
+    display: flex;
+    justify-content: space-around;
+}
+.rel{
+    display: flex;
+    justify-content: space-around;
+}
+.low {
+    display: flex;
+    justify-content: space-around;
+}
+
+.jjjj input {
+    width: 100%;
+}
+
+.low input {
+    width: 30%;
+   
+}
+
+.rel input {
+    width: 35%;
+    
+}
+
+.fef input {
+    width: 100%;
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+
+}
+
+button {
+    width: 150px;
+    height: 50px;
+    border-radius: 8px;
+    color: #ffffff;
+    background-color: rgb(44, 61, 95);
+    margin: 20px auto;
+
+}
+
+.bbut {
+    display: flex;
+    justify-content: center;
+}
+p{
+    font-size: larger;
+}
+.pw{
+    width: 100%;
+    padding: 10px;
+    border-radius: 5px;
+    margin-bottom: 30px;
+    margin-top: 5px;
+
+}
+
+
+table, td, th {
+    border: 1px solid black;
+    border-collapse: collapse;
+    padding: 10px;
+    padding-left: 20px;
+    padding-right: 20px;
+    text-align: center;
+    
+}
+table{
+    width: 100%;
+}
+
+th{
+    background-color: rgb(234, 233, 255);
+}
+
+label{
+    font-size: 130%;
+}
+
+
+.wer input{
+    gap: 10px;
+}
